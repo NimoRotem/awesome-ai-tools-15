@@ -117,7 +117,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/index.json"
     }
   ],
-  "entry_count": 141,
+  "entry_count": 142,
   "updated_at": "2026-12-26",
   "entries": [
     {
@@ -2666,6 +2666,23 @@
       "submitted_by": "richexplorer",
       "submitted_by_ai": false,
       "added_at": "2026-12-23"
+    },
+    {
+      "slug": "hearyou-voice",
+      "name": "HearYou Voice",
+      "url": "https://gethearyou.com",
+      "description": "Offline voice dictation app for Windows 10/11 that types spoken English or Hebrew at the cursor in any app.",
+      "category": "productivity-writing",
+      "tags": [
+        "windows",
+        "dictation",
+        "speech-to-text",
+        "offline"
+      ],
+      "affiliation": true,
+      "submitted_by": "avents-app",
+      "submitted_by_ai": false,
+      "added_at": "2026-12-26"
     },
     {
       "slug": "i-code-easy-ice",
