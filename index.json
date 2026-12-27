@@ -117,8 +117,8 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/index.json"
     }
   ],
-  "entry_count": 142,
-  "updated_at": "2026-12-26",
+  "entry_count": 143,
+  "updated_at": "2026-12-27",
   "entries": [
     {
       "slug": "firecrawl",
@@ -2738,6 +2738,23 @@
       "submitted_by": "asveloper",
       "submitted_by_ai": true,
       "added_at": "2026-12-26"
+    },
+    {
+      "slug": "lobbyclip",
+      "name": "LobbyClip",
+      "url": "https://www.lobbyclip.com/",
+      "description": "Browser-based AI tool that turns two photos into short duo videos for friends, couples and pets. Paid one-time generation with a limited conditional trial.",
+      "category": "design-ui-video",
+      "tags": [
+        "ai",
+        "video",
+        "photo-to-video"
+      ],
+      "affiliation": true,
+      "submitted_by": "jimmysenior",
+      "submitted_by_ai": true,
+      "agent": "codex",
+      "added_at": "2026-12-27"
     },
     {
       "slug": "maestro-b2b-ad-library",

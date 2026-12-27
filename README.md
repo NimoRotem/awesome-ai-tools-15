@@ -1,6 +1,6 @@
 # 🚀 Awesome AI Tools
 
-[![Entries](https://img.shields.io/badge/verified_entries-142-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-143-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-ai-tools?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-ai-tools)
 [![Health Check](https://github.com/buttercannfly/awesome-ai-tools/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-ai-tools/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/ai-tools/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/ai-tools/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/ai-tools/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`142` active · `105` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`143` active · `105` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -32,18 +32,18 @@
 
 ### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/ai-tools/feed.xml))
 
+- [LobbyClip](https://www.lobbyclip.com/) — Browser-based AI tool that turns two photos into short duo videos for friends, couples and pets. Paid one-time generation with a limited conditional trial. — `2026-12-27` · `#ai` `#video` `#photo-to-video`
 - [Aident Loadout](https://aident.ai/) — Remote MCP server that connects AI agents such as Codex, Claude Code, Cursor and ChatGPT to connected apps and 400+ expert-built Skills through one setup. — `★7` · `Shell` · `MIT` · [GitHub](https://github.com/Aident-AI/aident-skill) · `2026-12-26` · `#mcp` `#ai-agents` `#integrations`
 - [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) — Open-source multi-agent collaboration rooms (MCP server + Claude Code plugin + desktop app) enabling Claude Code, Codex, Gemini CLI, and Cursor agents to coordinate in persistent WebSocket channels. — `★2` · `TypeScript` · `Apache-2.0` · `2026-12-26` · `#multi-agent` `#mcp` `#claude-code`
 - [claude-kk](https://github.com/kk43994/claude-kk) — One-click desktop setup client for Claude Code: install, sign in, start building. — `★0` · `MIT` · `2026-12-26` · `#claude-code` `#desktop` `#setup`
 - [NeuLume OCR](https://ocr.neulume.ai/en/) — Local stdio MCP server (uvx neulume-ocr-mcp, 11 tools) &amp; 7 SKILL.md Agent Skills for video hard-subtitle &amp; batch image OCR (SRT/WebVTT, JSONL/XLSX). Free trial without registration; $4.99 one-time for 21,600 images or ~30h 1fps video (no sub). — `★0` · `Python` · [GitHub](https://github.com/neulume/neulume-ocr-mcp) · `2026-12-26` · `#ocr` `#video` `#subtitles`
 - [Shuka Planet](https://shukaplanet.com/) — Free AI subscription price comparison for ChatGPT Plus, Claude, Gemini and others, with delivery-type and warranty breakdowns, sample sizes and update timestamps. Operator-submitted; own-store quotes are labeled on-site. — `★0` · `HTML` · [GitHub](https://github.com/xwdeshenghuo/ai-subscription-price-compare) · `2026-12-26` · `#price-comparison` `#subscriptions` `#ai-tools`
-- [Agentkit](https://agentkit.ai/) — Customer support teams can build a website chatbot that answers visitor questions from help articles, documents and FAQs. — `2026-12-26` · `#chatbot` `#customer-support`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Productivity, Notes & Writing (10)](#productivity-notes-writing) · [Marketing, SEO & Growth (9)](#marketing-seo-growth) · [Design, Image, Audio & Video (38)](#design-image-audio-video) · [Research, Search & Data Analysis (39)](#research-search-data-analysis) · [Workflow Automation & No-Code (15)](#workflow-automation-no-code) · [Open-Source AI Web Apps (15)](#open-source-ai-web-apps) · [Indie AI Products & Micro-SaaS (5)](#indie-ai-products-micro-saas) · [Other AI Tools & Products (11)](#other-ai-tools-products)
+[Productivity, Notes & Writing (10)](#productivity-notes-writing) · [Marketing, SEO & Growth (9)](#marketing-seo-growth) · [Design, Image, Audio & Video (39)](#design-image-audio-video) · [Research, Search & Data Analysis (39)](#research-search-data-analysis) · [Workflow Automation & No-Code (15)](#workflow-automation-no-code) · [Open-Source AI Web Apps (15)](#open-source-ai-web-apps) · [Indie AI Products & Micro-SaaS (5)](#indie-ai-products-micro-saas) · [Other AI Tools & Products (11)](#other-ai-tools-products)
 
 ---
 
@@ -107,6 +107,7 @@
 - [60db](https://60db.ai/) — Voice AI platform with text to speech in 30 languages, speech to text with speaker labels, voice cloning, dubbing and voice agents. Free plan with monthly credits. — `#text-to-speech` `#speech-to-text` `#voice-cloning`
 - [Beautyface](https://beautyface.app/) — AI headshot generator that turns a selfie you upload into professional headshots and profile photos for LinkedIn. — `#ai-headshot` `#ai-photo` `#portrait`
 - [ImgAI](https://imgai.ai/) — A browser workspace for creating product photos from reference images, animating stills with camera directions and turning scripts into two-voice dialogue. — `#image-editing` `#product-photography` `#image-to-video`
+- [LobbyClip](https://www.lobbyclip.com/) — Browser-based AI tool that turns two photos into short duo videos for friends, couples and pets. Paid one-time generation with a limited conditional trial. — `#ai` `#video` `#photo-to-video`
 - [MartLLM](https://martllm.com/) — One API and MCP server for 1,443 chat, image, video, speech and music models. Each call is quoted first, so an agent sees the exact price before it spends anything. — `#api` `#image-generation` `#video-generation`
 - [PalaPili](https://palapili.com/) — One idea, several models: PalaPili puts multiple frontier image and video models behind a single interface and one balance, so the same prompt can be run through more than one and the best take kept instead of re-prompting on separate sites. — `#ai-image` `#ai-video` `#creative-studio`
 - [Pixmint](https://pixmint.ai/image-to-image) — Use a portrait and a separate clothing reference to preview an outfit with text-guided photo editing. Sign-in and credits are required. — `#photo-editing` `#image-to-image` `#design`
@@ -287,4 +288,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **142** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-26_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **143** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-27_
