@@ -1,6 +1,6 @@
 # 🚀 Awesome AI Tools
 
-[![Entries](https://img.shields.io/badge/verified_entries-143-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-144-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-ai-tools?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-ai-tools)
 [![Health Check](https://github.com/buttercannfly/awesome-ai-tools/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-ai-tools/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/ai-tools/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/ai-tools/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/ai-tools/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`143` active · `105` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`144` active · `105` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -32,18 +32,18 @@
 
 ### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/ai-tools/feed.xml))
 
+- [AI Agent Approval Policy Builder](https://agentsfinance.io/free-tools/ai-agent-approval-policy/) — Free browser tool for finance teams that builds an AI agent permission matrix and approval policy: what the agent may do alone, what needs human approval, amount limits and segregation of duties, plus instructions for Claude, ChatGPT or Copilot. No sign-up. — `2026-12-27` · `#finance` `#ai-agents` `#governance`
 - [LobbyClip](https://www.lobbyclip.com/) — Browser-based AI tool that turns two photos into short duo videos for friends, couples and pets. Paid one-time generation with a limited conditional trial. — `2026-12-27` · `#ai` `#video` `#photo-to-video`
 - [Aident Loadout](https://aident.ai/) — Remote MCP server that connects AI agents such as Codex, Claude Code, Cursor and ChatGPT to connected apps and 400+ expert-built Skills through one setup. — `★7` · `Shell` · `MIT` · [GitHub](https://github.com/Aident-AI/aident-skill) · `2026-12-26` · `#mcp` `#ai-agents` `#integrations`
 - [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) — Open-source multi-agent collaboration rooms (MCP server + Claude Code plugin + desktop app) enabling Claude Code, Codex, Gemini CLI, and Cursor agents to coordinate in persistent WebSocket channels. — `★2` · `TypeScript` · `Apache-2.0` · `2026-12-26` · `#multi-agent` `#mcp` `#claude-code`
 - [claude-kk](https://github.com/kk43994/claude-kk) — One-click desktop setup client for Claude Code: install, sign in, start building. — `★0` · `MIT` · `2026-12-26` · `#claude-code` `#desktop` `#setup`
 - [NeuLume OCR](https://ocr.neulume.ai/en/) — Local stdio MCP server (uvx neulume-ocr-mcp, 11 tools) &amp; 7 SKILL.md Agent Skills for video hard-subtitle &amp; batch image OCR (SRT/WebVTT, JSONL/XLSX). Free trial without registration; $4.99 one-time for 21,600 images or ~30h 1fps video (no sub). — `★0` · `Python` · [GitHub](https://github.com/neulume/neulume-ocr-mcp) · `2026-12-26` · `#ocr` `#video` `#subtitles`
-- [Shuka Planet](https://shukaplanet.com/) — Free AI subscription price comparison for ChatGPT Plus, Claude, Gemini and others, with delivery-type and warranty breakdowns, sample sizes and update timestamps. Operator-submitted; own-store quotes are labeled on-site. — `★0` · `HTML` · [GitHub](https://github.com/xwdeshenghuo/ai-subscription-price-compare) · `2026-12-26` · `#price-comparison` `#subscriptions` `#ai-tools`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Productivity, Notes & Writing (10)](#productivity-notes-writing) · [Marketing, SEO & Growth (9)](#marketing-seo-growth) · [Design, Image, Audio & Video (39)](#design-image-audio-video) · [Research, Search & Data Analysis (39)](#research-search-data-analysis) · [Workflow Automation & No-Code (15)](#workflow-automation-no-code) · [Open-Source AI Web Apps (15)](#open-source-ai-web-apps) · [Indie AI Products & Micro-SaaS (5)](#indie-ai-products-micro-saas) · [Other AI Tools & Products (11)](#other-ai-tools-products)
+[Productivity, Notes & Writing (10)](#productivity-notes-writing) · [Marketing, SEO & Growth (9)](#marketing-seo-growth) · [Design, Image, Audio & Video (39)](#design-image-audio-video) · [Research, Search & Data Analysis (39)](#research-search-data-analysis) · [Workflow Automation & No-Code (16)](#workflow-automation-no-code) · [Open-Source AI Web Apps (15)](#open-source-ai-web-apps) · [Indie AI Products & Micro-SaaS (5)](#indie-ai-products-micro-saas) · [Other AI Tools & Products (11)](#other-ai-tools-products)
 
 ---
 
@@ -176,6 +176,7 @@
 - [Virtual AI Factory](https://github.com/alebgl77/ai-factory) — Test an AI agent’s recovery after an ERP timeout. With Python 3.11+, run pip install ./api then python examples/adaptive_workbench.py from the repo root. The simulated ERP held one draft after restart. Live writes require an ERP adapter. — `★1` · `Python` · `MIT` · `#ai-agents` `#python` `#erp`
 - [NeoMundi](https://neomundi.io/) — Measures AI replies, lets workflow rules route questionable answers for human review, and provides signed records when issued. Trial includes 500 observations. — `★0` · `Python` · `Apache-2.0` · [GitHub](https://github.com/neomundi-io/neomundi-integrations) · `#observability` `#n8n` `#evaluation`
 - [Agentkit](https://agentkit.ai/) — Customer support teams can build a website chatbot that answers visitor questions from help articles, documents and FAQs. — `#chatbot` `#customer-support`
+- [AI Agent Approval Policy Builder](https://agentsfinance.io/free-tools/ai-agent-approval-policy/) — Free browser tool for finance teams that builds an AI agent permission matrix and approval policy: what the agent may do alone, what needs human approval, amount limits and segregation of duties, plus instructions for Claude, ChatGPT or Copilot. No sign-up. — `#finance` `#ai-agents` `#governance`
 - [Greta.sh](https://www.greta.sh/) — AI app builder for vibe coding: describe an idea in plain English, then build, edit and deploy a full-stack web app. Free plan with daily credits. — `#app-builder` `#vibe-coding` `#no-code`
 
 ### Open-Source AI Web Apps
@@ -288,4 +289,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **143** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-27_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **144** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-27_
