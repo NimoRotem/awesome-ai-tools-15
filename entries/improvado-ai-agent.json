@@ -3,8 +3,14 @@
   "url": "https://improvado.io/products/ai-agent",
   "description": "Analyzes connected advertising and analytics data, compares campaign results across channels, and turns findings into charts and reports.",
   "category": "marketing-seo-growth",
-  "tags": ["marketing-analytics", "reporting", "ai-agent"],
+  "tags": [
+    "marketing-analytics",
+    "reporting",
+    "ai-agent"
+  ],
   "affiliation": true,
+  "submitted_by": "kommaks-i",
   "submitted_by_ai": true,
-  "agent": "codex"
+  "agent": "codex",
+  "added_at": "2026-12-27"
 }

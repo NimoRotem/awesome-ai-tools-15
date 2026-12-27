@@ -117,7 +117,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/index.json"
     }
   ],
-  "entry_count": 147,
+  "entry_count": 148,
   "updated_at": "2026-12-27",
   "entries": [
     {
@@ -2754,6 +2754,23 @@
       "submitted_by_ai": true,
       "agent": "codex",
       "added_at": "2026-12-26"
+    },
+    {
+      "slug": "improvado-ai-agent",
+      "name": "Improvado AI Agent",
+      "url": "https://improvado.io/products/ai-agent",
+      "description": "Analyzes connected advertising and analytics data, compares campaign results across channels, and turns findings into charts and reports.",
+      "category": "marketing-seo-growth",
+      "tags": [
+        "marketing-analytics",
+        "reporting",
+        "ai-agent"
+      ],
+      "affiliation": true,
+      "submitted_by": "kommaks-i",
+      "submitted_by_ai": true,
+      "agent": "codex",
+      "added_at": "2026-12-27"
     },
     {
       "slug": "iptorch",
