@@ -1,6 +1,6 @@
 # 🚀 Awesome AI Tools
 
-[![Entries](https://img.shields.io/badge/verified_entries-144-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-145-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-ai-tools?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-ai-tools)
 [![Health Check](https://github.com/buttercannfly/awesome-ai-tools/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-ai-tools/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/ai-tools/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/ai-tools/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/ai-tools/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`144` active · `105` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`145` active · `105` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -34,16 +34,16 @@
 
 - [AI Agent Approval Policy Builder](https://agentsfinance.io/free-tools/ai-agent-approval-policy/) — Free browser tool for finance teams that builds an AI agent permission matrix and approval policy: what the agent may do alone, what needs human approval, amount limits and segregation of duties, plus instructions for Claude, ChatGPT or Copilot. No sign-up. — `2026-12-27` · `#finance` `#ai-agents` `#governance`
 - [LobbyClip](https://www.lobbyclip.com/) — Browser-based AI tool that turns two photos into short duo videos for friends, couples and pets. Paid one-time generation with a limited conditional trial. — `2026-12-27` · `#ai` `#video` `#photo-to-video`
+- [Sofia](https://www.sofia-post.com/en) — Drafts social captions from photos and lets small businesses review and schedule posts through WhatsApp. — `2026-12-27` · `#social-media` `#marketing` `#scheduling`
 - [Aident Loadout](https://aident.ai/) — Remote MCP server that connects AI agents such as Codex, Claude Code, Cursor and ChatGPT to connected apps and 400+ expert-built Skills through one setup. — `★7` · `Shell` · `MIT` · [GitHub](https://github.com/Aident-AI/aident-skill) · `2026-12-26` · `#mcp` `#ai-agents` `#integrations`
 - [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) — Open-source multi-agent collaboration rooms (MCP server + Claude Code plugin + desktop app) enabling Claude Code, Codex, Gemini CLI, and Cursor agents to coordinate in persistent WebSocket channels. — `★2` · `TypeScript` · `Apache-2.0` · `2026-12-26` · `#multi-agent` `#mcp` `#claude-code`
 - [claude-kk](https://github.com/kk43994/claude-kk) — One-click desktop setup client for Claude Code: install, sign in, start building. — `★0` · `MIT` · `2026-12-26` · `#claude-code` `#desktop` `#setup`
-- [NeuLume OCR](https://ocr.neulume.ai/en/) — Local stdio MCP server (uvx neulume-ocr-mcp, 11 tools) &amp; 7 SKILL.md Agent Skills for video hard-subtitle &amp; batch image OCR (SRT/WebVTT, JSONL/XLSX). Free trial without registration; $4.99 one-time for 21,600 images or ~30h 1fps video (no sub). — `★0` · `Python` · [GitHub](https://github.com/neulume/neulume-ocr-mcp) · `2026-12-26` · `#ocr` `#video` `#subtitles`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Productivity, Notes & Writing (10)](#productivity-notes-writing) · [Marketing, SEO & Growth (9)](#marketing-seo-growth) · [Design, Image, Audio & Video (39)](#design-image-audio-video) · [Research, Search & Data Analysis (39)](#research-search-data-analysis) · [Workflow Automation & No-Code (16)](#workflow-automation-no-code) · [Open-Source AI Web Apps (15)](#open-source-ai-web-apps) · [Indie AI Products & Micro-SaaS (5)](#indie-ai-products-micro-saas) · [Other AI Tools & Products (11)](#other-ai-tools-products)
+[Productivity, Notes & Writing (10)](#productivity-notes-writing) · [Marketing, SEO & Growth (10)](#marketing-seo-growth) · [Design, Image, Audio & Video (39)](#design-image-audio-video) · [Research, Search & Data Analysis (39)](#research-search-data-analysis) · [Workflow Automation & No-Code (16)](#workflow-automation-no-code) · [Open-Source AI Web Apps (15)](#open-source-ai-web-apps) · [Indie AI Products & Micro-SaaS (5)](#indie-ai-products-micro-saas) · [Other AI Tools & Products (11)](#other-ai-tools-products)
 
 ---
 
@@ -75,6 +75,7 @@
 - [FirstSales](https://firstsales.io/) — AI sales development tool for cold email. Researches prospects, drafts personalised sequences, warms up mailboxes for 21 days and checks mailbox health every hour. Paid, with a $1 trial. — `#sales` `#cold-email` `#outreach`
 - [LinkedCamp](https://www.linkedcamp.com/) — LinkedIn and email outreach platform with a remote MCP server, so campaigns, replies and reports can be run from ChatGPT, Claude or Cursor. Paid plans only. — `#linkedin` `#outreach` `#mcp`
 - [Maestro B2B Ad Library](https://maestrogtm.com/b2b-ad-library/) — Search LinkedIn and Meta ads by advertiser or phrase in Claude or ChatGPT. Open the original ad to check its copy and compare the offer with the landing page. — `#advertising` `#research` `#linkedin`
+- [Sofia](https://www.sofia-post.com/en) — Drafts social captions from photos and lets small businesses review and schedule posts through WhatsApp. — `#social-media` `#marketing` `#scheduling`
 
 ### Design, Image, Audio & Video
 
@@ -289,4 +290,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **144** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-27_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **145** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-27_

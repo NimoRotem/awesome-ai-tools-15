@@ -117,7 +117,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/index.json"
     }
   ],
-  "entry_count": 144,
+  "entry_count": 145,
   "updated_at": "2026-12-27",
   "entries": [
     {
@@ -3018,6 +3018,22 @@
       "submitted_by": "UnknownXExploits",
       "submitted_by_ai": false,
       "added_at": "2026-12-23"
+    },
+    {
+      "slug": "sofia",
+      "name": "Sofia",
+      "url": "https://www.sofia-post.com/en",
+      "description": "Drafts social captions from photos and lets small businesses review and schedule posts through WhatsApp.",
+      "category": "marketing-seo-growth",
+      "tags": [
+        "social-media",
+        "marketing",
+        "scheduling"
+      ],
+      "submitted_by": "badjilounes",
+      "submitted_by_ai": true,
+      "agent": "codex",
+      "added_at": "2026-12-27"
     },
     {
       "slug": "spokesx",
