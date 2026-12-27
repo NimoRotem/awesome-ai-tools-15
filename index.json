@@ -117,7 +117,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/index.json"
     }
   ],
-  "entry_count": 145,
+  "entry_count": 146,
   "updated_at": "2026-12-27",
   "entries": [
     {
@@ -2568,6 +2568,22 @@
       "submitted_by_ai": true,
       "agent": "antigravity",
       "added_at": "2026-12-22"
+    },
+    {
+      "slug": "apidly-cloud",
+      "name": "Apidly Cloud",
+      "url": "https://apidly.com/",
+      "description": "GPU servers and serverless inference endpoints for AI workloads, billed per second, with an API, CLI and MCP server.",
+      "category": "other",
+      "tags": [
+        "gpu",
+        "inference",
+        "infrastructure",
+        "developer-tools"
+      ],
+      "submitted_by": "idimetrix",
+      "submitted_by_ai": false,
+      "added_at": "2026-12-27"
     },
     {
       "slug": "aura-effects",
