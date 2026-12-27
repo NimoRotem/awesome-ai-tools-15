@@ -1,6 +1,6 @@
 # 🚀 Awesome AI Tools
 
-[![Entries](https://img.shields.io/badge/verified_entries-146-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-147-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-ai-tools?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-ai-tools)
 [![Health Check](https://github.com/buttercannfly/awesome-ai-tools/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-ai-tools/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/ai-tools/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/ai-tools/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/ai-tools/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`146` active · `105` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`147` active · `105` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -34,16 +34,16 @@
 
 - [AI Agent Approval Policy Builder](https://agentsfinance.io/free-tools/ai-agent-approval-policy/) — Free browser tool for finance teams that builds an AI agent permission matrix and approval policy: what the agent may do alone, what needs human approval, amount limits and segregation of duties, plus instructions for Claude, ChatGPT or Copilot. No sign-up. — `2026-12-27` · `#finance` `#ai-agents` `#governance`
 - [Apidly Cloud](https://apidly.com/) — GPU servers and serverless inference endpoints for AI workloads, billed per second, with an API, CLI and MCP server. — `2026-12-27` · `#gpu` `#inference` `#infrastructure`
+- [IPtorch](https://iptorch.com/) — Mechanical patent prior-art search and element-by-element DOCX/XLSX/PDF claim charts across 7.2M+ US utility grants (1976+) and EP publications (Dec 1978+), with a free public remote MCP connector. — `2026-12-27` · `#patents` `#prior-art` `#legal`
 - [LobbyClip](https://www.lobbyclip.com/) — Browser-based AI tool that turns two photos into short duo videos for friends, couples and pets. Paid one-time generation with a limited conditional trial. — `2026-12-27` · `#ai` `#video` `#photo-to-video`
 - [Sofia](https://www.sofia-post.com/en) — Drafts social captions from photos and lets small businesses review and schedule posts through WhatsApp. — `2026-12-27` · `#social-media` `#marketing` `#scheduling`
 - [Aident Loadout](https://aident.ai/) — Remote MCP server that connects AI agents such as Codex, Claude Code, Cursor and ChatGPT to connected apps and 400+ expert-built Skills through one setup. — `★7` · `Shell` · `MIT` · [GitHub](https://github.com/Aident-AI/aident-skill) · `2026-12-26` · `#mcp` `#ai-agents` `#integrations`
-- [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) — Open-source multi-agent collaboration rooms (MCP server + Claude Code plugin + desktop app) enabling Claude Code, Codex, Gemini CLI, and Cursor agents to coordinate in persistent WebSocket channels. — `★2` · `TypeScript` · `Apache-2.0` · `2026-12-26` · `#multi-agent` `#mcp` `#claude-code`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Productivity, Notes & Writing (10)](#productivity-notes-writing) · [Marketing, SEO & Growth (10)](#marketing-seo-growth) · [Design, Image, Audio & Video (39)](#design-image-audio-video) · [Research, Search & Data Analysis (39)](#research-search-data-analysis) · [Workflow Automation & No-Code (16)](#workflow-automation-no-code) · [Open-Source AI Web Apps (15)](#open-source-ai-web-apps) · [Indie AI Products & Micro-SaaS (5)](#indie-ai-products-micro-saas) · [Other AI Tools & Products (12)](#other-ai-tools-products)
+[Productivity, Notes & Writing (10)](#productivity-notes-writing) · [Marketing, SEO & Growth (10)](#marketing-seo-growth) · [Design, Image, Audio & Video (39)](#design-image-audio-video) · [Research, Search & Data Analysis (40)](#research-search-data-analysis) · [Workflow Automation & No-Code (16)](#workflow-automation-no-code) · [Open-Source AI Web Apps (15)](#open-source-ai-web-apps) · [Indie AI Products & Micro-SaaS (5)](#indie-ai-products-micro-saas) · [Other AI Tools & Products (12)](#other-ai-tools-products)
 
 ---
 
@@ -158,6 +158,7 @@
 - [AITrustList](https://aitrustlist.com/) — AITrustList separates what it sells from what it ranks. Sponsored placements are clearly labeled and never affect the organic ranking, and every listing carries a named editor's pros and cons with a last-verified date. Free to browse, no registration. — `#ai-directory` `#ai-tools` `#discovery`
 - [AllAITools.app](https://allaitools.app/) — Source-verified directory of 107 AI tools across 18 categories with side-by-side pricing comparison, browser-local AI stacks, and Markdown endpoints. — `#ai-directory` `#ai-tools` `#comparison`
 - [Baywick Property Market](https://www.baywick.co.uk/developers/mcp/) — Free, read-only MCP server for recorded house sales in England and Wales. AI assistants can compare postcode districts, check a budget and read the evidence behind a home estimate. No account or API key. — `Remote MCP` · `#mcp` `#property` `#uk`
+- [IPtorch](https://iptorch.com/) — Mechanical patent prior-art search and element-by-element DOCX/XLSX/PDF claim charts across 7.2M+ US utility grants (1976+) and EP publications (Dec 1978+), with a free public remote MCP connector. — `#patents` `#prior-art` `#legal`
 - [RedCopilot](https://redcopilot.certifiedkarma.com/) — AI chat over recent Reddit data for market research: what people in a niche discuss, trending posts per subreddit and threads by keyword, with links to the source threads. Also a hosted read-only MCP server. — `#reddit` `#market-research` `#social-listening`
 - [TokenFind](https://tokenfind.cn/) — Chinese directory comparing free quotas and API pricing across 330+ AI model providers, linked to official pricing pages. — `#ai` `#api` `#pricing`
 
@@ -291,4 +292,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **146** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-27_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **147** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-27_

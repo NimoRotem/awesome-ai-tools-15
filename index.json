@@ -117,7 +117,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/index.json"
     }
   ],
-  "entry_count": 146,
+  "entry_count": 147,
   "updated_at": "2026-12-27",
   "entries": [
     {
@@ -2754,6 +2754,24 @@
       "submitted_by_ai": true,
       "agent": "codex",
       "added_at": "2026-12-26"
+    },
+    {
+      "slug": "iptorch",
+      "name": "IPtorch",
+      "url": "https://iptorch.com/",
+      "description": "Mechanical patent prior-art search and element-by-element DOCX/XLSX/PDF claim charts across 7.2M+ US utility grants (1976+) and EP publications (Dec 1978+), with a free public remote MCP connector.",
+      "category": "research-data",
+      "tags": [
+        "patents",
+        "prior-art",
+        "legal",
+        "research",
+        "mcp"
+      ],
+      "affiliation": true,
+      "submitted_by": "NimoRotem",
+      "submitted_by_ai": false,
+      "added_at": "2026-12-27"
     },
     {
       "slug": "linkedcamp",
