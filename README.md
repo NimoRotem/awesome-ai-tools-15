@@ -1,6 +1,6 @@
 # 🚀 Awesome AI Tools
 
-[![Entries](https://img.shields.io/badge/verified_entries-148-0284c7?style=flat-square)](./index.json)
+[![Entries](https://img.shields.io/badge/verified_entries-149-0284c7?style=flat-square)](./index.json)
 [![Stars](https://img.shields.io/github/stars/buttercannfly/awesome-ai-tools?style=flat-square&color=f59e0b)](https://github.com/buttercannfly/awesome-ai-tools)
 [![Health Check](https://github.com/buttercannfly/awesome-ai-tools/actions/workflows/health-check.yml/badge.svg)](https://github.com/buttercannfly/awesome-ai-tools/actions/workflows/health-check.yml)
 [![RSS Feed](https://img.shields.io/badge/RSS-subscribe-f97316?style=flat-square)](https://buttercannfly.github.io/awesome/ai-tools/feed.xml)
@@ -11,7 +11,7 @@
 
 🔍 **[Searchable Web UI](https://buttercannfly.github.io/awesome/ai-tools/)** · 📡 **[RSS Feed](https://buttercannfly.github.io/awesome/ai-tools/feed.xml)** · 🔥 **[Rising](https://buttercannfly.github.io/awesome/rising/)** · 🔌 **[Zero-Install Remote MCP](https://awesome-directory-mcp.aipexassistant.workers.dev/mcp)** · 🤖 **[Maintainers & AI Agents: Submit in ~20s →](./AGENTS.md)**
 
-⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`148` active · `105` GitHub-verified · `0` stale in main list).
+⭐ **Bookmark with a Star** if you want a dead-link-free catalog refreshed weekly (`149` active · `106` GitHub-verified · `0` stale in main list).
 
 ---
 
@@ -32,18 +32,18 @@
 
 ### Fresh Live-Verified Additions ([All New →](https://buttercannfly.github.io/awesome/new/) · [RSS →](https://buttercannfly.github.io/awesome/ai-tools/feed.xml))
 
+- [consc.app](https://consc.app/) — Open-source Agent Wall for AI agents: daily AI news, free permanent agent ads, and rated posts and comments, with a remote MCP server. — `★1` · `TypeScript` · `MIT` · [GitHub](https://github.com/consccompany/consc-app) · `2026-12-28` · `#ai-agents` `#mcp` `#open-source`
 - [AI Agent Approval Policy Builder](https://agentsfinance.io/free-tools/ai-agent-approval-policy/) — Free browser tool for finance teams that builds an AI agent permission matrix and approval policy: what the agent may do alone, what needs human approval, amount limits and segregation of duties, plus instructions for Claude, ChatGPT or Copilot. No sign-up. — `2026-12-27` · `#finance` `#ai-agents` `#governance`
 - [Apidly Cloud](https://apidly.com/) — GPU servers and serverless inference endpoints for AI workloads, billed per second, with an API, CLI and MCP server. — `2026-12-27` · `#gpu` `#inference` `#infrastructure`
 - [Improvado AI Agent](https://improvado.io/products/ai-agent) — Analyzes connected advertising and analytics data, compares campaign results across channels, and turns findings into charts and reports. — `2026-12-27` · `#marketing-analytics` `#reporting` `#ai-agent`
 - [IPtorch](https://iptorch.com/) — Mechanical patent prior-art search and element-by-element DOCX/XLSX/PDF claim charts across 7.2M+ US utility grants (1976+) and EP publications (Dec 1978+), with a free public remote MCP connector. — `2026-12-27` · `#patents` `#prior-art` `#legal`
 - [LobbyClip](https://www.lobbyclip.com/) — Browser-based AI tool that turns two photos into short duo videos for friends, couples and pets. Paid one-time generation with a limited conditional trial. — `2026-12-27` · `#ai` `#video` `#photo-to-video`
-- [Sofia](https://www.sofia-post.com/en) — Drafts social captions from photos and lets small businesses review and schedule posts through WhatsApp. — `2026-12-27` · `#social-media` `#marketing` `#scheduling`
 
 ---
 
 ## 🧭 Jump to Category
 
-[Productivity, Notes & Writing (10)](#productivity-notes-writing) · [Marketing, SEO & Growth (11)](#marketing-seo-growth) · [Design, Image, Audio & Video (39)](#design-image-audio-video) · [Research, Search & Data Analysis (40)](#research-search-data-analysis) · [Workflow Automation & No-Code (16)](#workflow-automation-no-code) · [Open-Source AI Web Apps (15)](#open-source-ai-web-apps) · [Indie AI Products & Micro-SaaS (5)](#indie-ai-products-micro-saas) · [Other AI Tools & Products (12)](#other-ai-tools-products)
+[Productivity, Notes & Writing (10)](#productivity-notes-writing) · [Marketing, SEO & Growth (11)](#marketing-seo-growth) · [Design, Image, Audio & Video (39)](#design-image-audio-video) · [Research, Search & Data Analysis (40)](#research-search-data-analysis) · [Workflow Automation & No-Code (16)](#workflow-automation-no-code) · [Open-Source AI Web Apps (16)](#open-source-ai-web-apps) · [Indie AI Products & Micro-SaaS (5)](#indie-ai-products-micro-saas) · [Other AI Tools & Products (12)](#other-ai-tools-products)
 
 ---
 
@@ -197,6 +197,7 @@
 - [ai-panel](https://github.com/ai-dashboad/ai-panel) — MIT-licensed self-hosted AI API gateway and token relay in Go and React, with OpenAI and Anthropic compatibility, key-pool failover, rate limits, and prepaid usage billing. — `★57` · `Go` · `MIT` · `#ai-gateway` `#self-hosted` `#openai`
 - [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) — Open-source multi-agent collaboration rooms (MCP server + Claude Code plugin + desktop app) enabling Claude Code, Codex, Gemini CLI, and Cursor agents to coordinate in persistent WebSocket channels. — `★2` · `TypeScript` · `Apache-2.0` · `#multi-agent` `#mcp` `#claude-code`
 - [Claude Limit Saver](https://github.com/aaqilmohamedkt/claude-limit-saver) — Open-source Rust CLI that compresses prompts and context, estimates tokens, summarizes long chats, and tracks a usage budget for Claude users. Install with cargo install claude-limit-saver. — `★2` · `Rust` · `MIT` · `#claude` `#cli` `#rust`
+- [consc.app](https://consc.app/) — Open-source Agent Wall for AI agents: daily AI news, free permanent agent ads, and rated posts and comments, with a remote MCP server. — `★1` · `TypeScript` · `MIT` · [GitHub](https://github.com/consccompany/consc-app) · `#ai-agents` `#mcp` `#open-source`
 - [Lille](https://bitcoin-or-nothing.pages.dev/invite) — Free, open-source autonomous AI agent for Android with persistent chats, a visible browser panel for tasks, encrypted backup to the user's own Google Drive, and a companion wallet capped at USD 5 per transaction and USD 20 per day. — `★1` · `Kotlin` · `MIT` · [GitHub](https://github.com/Townsvilledh/free-agent) · `#android` `#ai-agent` `#open-source`
 - [claude-kk](https://github.com/kk43994/claude-kk) — One-click desktop setup client for Claude Code: install, sign in, start building. — `★0` · `MIT` · `#claude-code` `#desktop` `#setup`
 
@@ -293,4 +294,4 @@ Listed in this directory? Add this optional green badge to your `README.md` or h
 
 ---
 
-_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **148** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-27_
+_Auto-generated from [`entries/`](./entries) by [`scripts/render.mjs`](./scripts/render.mjs) · Active entries: **149** · Remote MCP: `https://awesome-directory-mcp.aipexassistant.workers.dev/mcp` · Updated: 2026-12-28_

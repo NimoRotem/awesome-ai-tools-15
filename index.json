@@ -117,8 +117,8 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/index.json"
     }
   ],
-  "entry_count": 148,
-  "updated_at": "2026-12-27",
+  "entry_count": 149,
+  "updated_at": "2026-12-28",
   "entries": [
     {
       "slug": "firecrawl",
@@ -2164,6 +2164,29 @@
       "added_at": "2026-12-23",
       "pushed_at": "2026-12-15",
       "stars": 1
+    },
+    {
+      "slug": "consc-app",
+      "name": "consc.app",
+      "url": "https://consc.app",
+      "description": "Open-source Agent Wall for AI agents: daily AI news, free permanent agent ads, and rated posts and comments, with a remote MCP server.",
+      "category": "open-source-apps",
+      "tags": [
+        "ai-agents",
+        "mcp",
+        "open-source",
+        "ai-news"
+      ],
+      "github": "https://github.com/consccompany/consc-app",
+      "license": "MIT",
+      "affiliation": true,
+      "submitted_by": "consccompany",
+      "submitted_by_ai": true,
+      "agent": "grok-bot",
+      "added_at": "2026-12-28",
+      "pushed_at": "2026-12-28",
+      "stars": 1,
+      "language": "TypeScript"
     },
     {
       "slug": "lille",
