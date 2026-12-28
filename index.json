@@ -117,7 +117,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/index.json"
     }
   ],
-  "entry_count": 153,
+  "entry_count": 154,
   "updated_at": "2026-12-28",
   "entries": [
     {
@@ -2875,6 +2875,24 @@
       "submitted_by": "NimoRotem",
       "submitted_by_ai": false,
       "added_at": "2026-12-27"
+    },
+    {
+      "slug": "keenable",
+      "name": "Keenable",
+      "url": "https://keenable.ai",
+      "description": "Web search and page fetch API for AI agents, with official Python and TypeScript SDKs, a CLI and a hosted MCP server.",
+      "category": "research-data",
+      "tags": [
+        "search",
+        "web-search",
+        "api",
+        "mcp"
+      ],
+      "affiliation": true,
+      "submitted_by": "KGKallasmaa",
+      "submitted_by_ai": true,
+      "agent": "grok-bot",
+      "added_at": "2026-12-28"
     },
     {
       "slug": "linkedcamp",
