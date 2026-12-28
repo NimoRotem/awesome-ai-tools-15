@@ -117,7 +117,7 @@
       "index_url": "https://raw.githubusercontent.com/buttercannfly/awesome-seo-tools/main/index.json"
     }
   ],
-  "entry_count": 155,
+  "entry_count": 156,
   "updated_at": "2026-12-28",
   "entries": [
     {
@@ -3012,6 +3012,23 @@
       "agent": "claude-code",
       "added_at": "2026-12-22",
       "checked_at": "2026-12-28"
+    },
+    {
+      "slug": "google-jobs-scraper-apify",
+      "name": "Google Jobs Scraper (Apify)",
+      "url": "https://apify.com/johnvc/google-jobs-scraper",
+      "description": "Returns Google Jobs listings as structured data with title, company, location, salary and apply links.",
+      "category": "research-data",
+      "tags": [
+        "jobs",
+        "search",
+        "scraping",
+        "data"
+      ],
+      "affiliation": true,
+      "submitted_by": "johnisanerd",
+      "submitted_by_ai": false,
+      "added_at": "2026-12-28"
     },
     {
       "slug": "greta-sh",

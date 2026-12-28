@@ -1,0 +1,16 @@
+{
+  "name": "Google Jobs Scraper (Apify)",
+  "url": "https://apify.com/johnvc/google-jobs-scraper",
+  "description": "Returns Google Jobs listings as structured data with title, company, location, salary and apply links.",
+  "category": "research-data",
+  "tags": [
+    "jobs",
+    "search",
+    "scraping",
+    "data"
+  ],
+  "affiliation": true,
+  "submitted_by": "johnisanerd",
+  "submitted_by_ai": false,
+  "added_at": "2026-12-28"
+}
