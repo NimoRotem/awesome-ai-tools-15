@@ -11,11 +11,14 @@
   ],
   "github": "https://github.com/rohitg00/ai-engineering-from-scratch",
   "license": "MIT",
-  "stars": 83795,
+  "stars": 84447,
   "language": "Python",
-  "pushed_at": "2026-12-19",
+  "pushed_at": "2026-12-26",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 83795,
+  "stars_delta_7d": 652,
+  "checked_at": "2026-12-28"
 }

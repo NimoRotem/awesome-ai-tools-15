@@ -11,11 +11,14 @@
   ],
   "github": "https://github.com/lyogavin/airllm",
   "license": "Apache-2.0",
-  "stars": 44524,
+  "stars": 44673,
   "language": "Jupyter Notebook",
-  "pushed_at": "2026-12-21",
+  "pushed_at": "2026-12-28",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 44524,
+  "stars_delta_7d": 149,
+  "checked_at": "2026-12-28"
 }

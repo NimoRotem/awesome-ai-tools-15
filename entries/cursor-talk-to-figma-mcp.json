@@ -11,11 +11,14 @@
   ],
   "github": "https://github.com/grab/cursor-talk-to-figma-mcp",
   "license": "MIT",
-  "stars": 7175,
+  "stars": 7186,
   "language": "JavaScript",
   "pushed_at": "2026-07-26",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 7175,
+  "stars_delta_7d": 11,
+  "checked_at": "2026-12-28"
 }

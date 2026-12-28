@@ -11,11 +11,14 @@
   ],
   "github": "https://github.com/wandb/openui",
   "license": "Apache-2.0",
-  "stars": 23063,
+  "stars": 23110,
   "language": "TypeScript",
   "pushed_at": "2026-11-05",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 23063,
+  "stars_delta_7d": 47,
+  "checked_at": "2026-12-28"
 }

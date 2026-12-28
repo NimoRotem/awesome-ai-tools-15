@@ -14,7 +14,10 @@
   "submitted_by_ai": true,
   "agent": "seed",
   "added_at": "2026-12-19",
-  "stars": 161640,
-  "pushed_at": "2026-12-19",
-  "language": "Svelte"
+  "stars": 162321,
+  "pushed_at": "2026-12-28",
+  "language": "Svelte",
+  "stars_prev": 161640,
+  "stars_delta_7d": 681,
+  "checked_at": "2026-12-28"
 }

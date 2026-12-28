@@ -11,11 +11,14 @@
   ],
   "github": "https://github.com/GiovanniPasq/agentic-rag-for-dummies",
   "license": "MIT",
-  "stars": 4428,
+  "stars": 4437,
   "language": "Jupyter Notebook",
   "pushed_at": "2026-11-10",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 4428,
+  "stars_delta_7d": 9,
+  "checked_at": "2026-12-28"
 }

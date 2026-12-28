@@ -11,11 +11,14 @@
   ],
   "github": "https://github.com/a2aproject/A2A",
   "license": "Apache-2.0",
-  "stars": 27029,
+  "stars": 27103,
   "language": "Shell",
   "pushed_at": "2026-12-16",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 27029,
+  "stars_delta_7d": 74,
+  "checked_at": "2026-12-28"
 }

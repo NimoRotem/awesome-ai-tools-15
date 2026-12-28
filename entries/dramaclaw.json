@@ -10,11 +10,14 @@
     "aigc"
   ],
   "github": "https://github.com/dramaclaw/dramaclaw",
-  "stars": 5556,
-  "language": "Python",
-  "pushed_at": "2026-12-18",
+  "stars": 5211,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-28",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 5556,
+  "stars_delta_7d": 0,
+  "checked_at": "2026-12-28"
 }

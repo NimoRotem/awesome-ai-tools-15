@@ -10,11 +10,14 @@
     "deep-learning"
   ],
   "github": "https://github.com/rasbt/LLMs-from-scratch",
-  "stars": 110310,
+  "stars": 110645,
   "language": "Jupyter Notebook",
-  "pushed_at": "2026-12-17",
+  "pushed_at": "2026-12-27",
   "submitted_by": "buttercannfly",
   "submitted_by_ai": false,
   "agent": "curated-seed",
-  "added_at": "2026-12-19"
+  "added_at": "2026-12-19",
+  "stars_prev": 110310,
+  "stars_delta_7d": 335,
+  "checked_at": "2026-12-28"
 }
