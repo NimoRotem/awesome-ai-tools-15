@@ -1,0 +1,22 @@
+{
+  "name": "aiFetchly",
+  "url": "https://www.aifetchly.com",
+  "description": "Open-source, local-first desktop AI agent for business automation, including research, document processing, customer communication, scheduled workflows, plugins, and local business knowledge.",
+  "category": "open-source-apps",
+  "tags": [
+    "ai-agent",
+    "automation",
+    "local-first",
+    "open-source",
+    "desktop"
+  ],
+  "github": "https://github.com/robertzengcn/aiFetchly",
+  "affiliation": true,
+  "submitted_by": "dxshoppingdo",
+  "submitted_by_ai": false,
+  "added_at": "2026-12-28",
+  "pushed_at": "2026-12-26",
+  "stars": 3,
+  "language": "TypeScript",
+  "license": "Apache-2.0"
+}
