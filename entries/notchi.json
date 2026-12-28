@@ -1,9 +1,17 @@
 {
   "name": "Notchi",
+  "url": "https://notch.website",
   "description": "Local-first personal AI for Mac that lives in the notch/menu bar, with managed models and BYOK; macOS 14+. Download and claim by Dec 31, 2026 to keep it free forever; $19 one-time after.",
   "category": "indie-micro-saas",
-  "tags": ["macos", "personal-ai", "menu-bar", "byok", "local-first"],
-  "website": "https://notch.website",
-  "url": "https://notch.website",
-  "affiliation": true
+  "tags": [
+    "macos",
+    "personal-ai",
+    "menu-bar",
+    "byok",
+    "local-first"
+  ],
+  "affiliation": true,
+  "submitted_by": "cyrus-cai",
+  "submitted_by_ai": false,
+  "added_at": "2026-12-28"
 }
