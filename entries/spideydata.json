@@ -1,0 +1,22 @@
+{
+  "name": "SpideyData",
+  "url": "https://kieapi.com",
+  "description": "Web data platform with SERP, SEO, Reddit, YouTube and Google Maps APIs, a hosted MCP server, agent skills, and free browser tools for keyword and page checks.",
+  "category": "research-data",
+  "tags": [
+    "serp",
+    "seo",
+    "mcp",
+    "web-scraping",
+    "data"
+  ],
+  "github": "https://github.com/spideydata/spideydata-mcp",
+  "license": "MIT",
+  "affiliation": true,
+  "submitted_by": "spideydata",
+  "submitted_by_ai": true,
+  "agent": "grok-bot",
+  "added_at": "2026-12-28",
+  "pushed_at": "2026-12-18",
+  "stars": 0
+}
